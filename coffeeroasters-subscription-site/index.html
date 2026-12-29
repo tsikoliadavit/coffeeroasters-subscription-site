@@ -8,10 +8,10 @@
     <title>coffeeroasters-subscription-site</title>
   </head>
   <body class="min-h-screen font-[fraunces]">
-      <header class="flex justify-center ">
-       <div class="flex px-6 pt-8 justify-between min-w-93.75 md:pl-8">
+      <header class="flex lg:pt-10.75">
+       <div class="flex justify-between pl-6 pt-8 min-w-93.75 md:pl-8  lg:px-0 lg:pl-20 lg:pr-190">
          <img src="./images/logo.svg" alt="">
-        <img class=" md:hidden" src="./images/menu-icon.svg" alt="">
+        <img class="pr-10.25 md:hidden lg:hidden" src="./images/menu-icon.svg" alt="">
        </div>
 
        <nav class="hidden md:block pt-8 pr-10.25">
@@ -22,5 +22,26 @@
         </ul>
        </nav>
       </header>
+
+      <main class="mt-10">
+        <section class="px-6 md:px-9.75 lg:px-19.75">
+          <img class="md:hidden lg:hidden" src="./images/Bitmap-phone.svg" alt="">
+          <img class="hidden md:block lg:hidden" src="./images/Bitmap-tablet.svg" alt="">
+          <img class="hidden md:hidden lg:block" src="./images/Bitmap-desktop.svg" alt="">
+
+          <div class="z-1 relative left-6 bottom-100 text-white text-center max-w-69.75 md:flex md:flex-col md:left-14.5 lg:left-21.5 lg:bottom-117.5">
+            <h2 class="text-[#FEFCF7] text-[40px] font-black leading-10 md:text-left lg:w-123.25 lg:text-[72px] lg:leading-18">
+              Great coffee made simple.
+            </h2>
+
+            <p class="text-[#FEFCF7] font-[barlow] text-[15px] font-normal leading-6.25 opacity-[0.8] pt-6 pb-9.75 md:text-left md:w-99.5 lg:w-111.25 lg:text-[16px] lg:leading-6.5 lg:pb-14 lg:pt-8">
+              Start your mornings with the world’s best coffees. Try our expertly curated artisan 
+              coffees from our best roasters delivered directly to your door, at your schedule.
+            </p>
+
+            <button class="bg-[#0E8784] w-54.25 h-14 rounded-md text-[#FEFCF7] text-center text-[18px] font-bold leading-6.25">Create your plan</button>
+          </div>
+        </section>
+      </main>
   </body>
 </html>
