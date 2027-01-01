@@ -25,11 +25,11 @@
 
       <main class="mt-10">
         <section class="px-6 md:px-9.75 lg:px-19.75">
-          <img class="md:hidden lg:hidden" src="./images/Bitmap-phone.svg" alt="">
-          <img class="hidden md:block lg:hidden" src="./images/Bitmap-tablet.svg" alt="">
-          <img class="hidden md:hidden lg:block" src="./images/Bitmap-desktop.svg" alt="">
+          <img class="relative md:hidden lg:hidden" src="./images/Bitmap-phone.svg" alt="">
+          <img class="hidden md:block md:relative lg:hidden" src="./images/Bitmap-tablet.svg" alt="">
+          <img class="hidden md:hidden lg:block lg:relative" src="./images/Bitmap-desktop.svg" alt="">
 
-          <div class="z-1 relative left-6 bottom-100 text-white text-center max-w-69.75 md:flex md:flex-col md:left-14.5 lg:left-21.5 lg:bottom-117.5">
+          <div class="z-1 absolute top-50 right-12.5 text-white text-center max-w-69.75 md:flex md:flex-col md:left-25 lg:left-42.5 lg:top-62.5">
             <h2 class="text-[#FEFCF7] text-[40px] font-black leading-10 md:text-left lg:w-123.25 lg:text-[72px] lg:leading-18">
               Great coffee made simple.
             </h2>
@@ -40,6 +40,48 @@
             </p>
 
             <button class="bg-[#0E8784] w-54.25 h-14 rounded-md text-[#FEFCF7] text-center text-[18px] font-bold leading-6.25">Create your plan</button>
+          </div>
+        </section>
+
+        <section class="flex flex-col justify-center items-center mt-30">
+          <h2 class="font-black text-4xl lowercase tracking-[2px] bg-linear-to-b from-[#83888F] to-[#D1D5DB] bg-clip-text text-transparent select-none md:text-8xl md:from-gray-300 md:via-gray-200 md:to-[#FEFCF7] md:relative md:z-0 md:-mb-18.75 lg:-mb-27.5 lg:text-[183px] lg:leading-none lg:from-[#83888F]/35 lg:via-[#83888F]/15 lg:to-[#FEFCF7]">our collection</h2>
+
+          <div class="flex flex-col pt-7.5 gap-12 md:relative md:z-10 lg:flex-row">
+            <div class="flex flex-col items-center md:flex-row lg:flex-col">
+              <img src="./images/espresso.svg" alt="">
+
+              <div class="flex flex-col gap-4 max-w-[288px] text-center pt-6 md:text-left md:pb-8.75 md:pl-7.75 lg:text-center lg:max-w-63.75 lg:pt-17.75">
+                <h3 class="text-[#333D4B] text-[24px] font-black leading-8">Gran Espresso</h3>
+                <p class="text-[#333D4B] font-[barlow] text-[15px] font-normal leading-6.25">Light and flavorful blend with cocoa and black pepper for an intense experience</p>
+              </div>
+            </div>
+
+             <div class="flex flex-col items-center md:flex-row lg:flex-col">
+              <img src="./images/planalto.svg" alt="">
+
+              <div class="flex flex-col gap-4 max-w-[288px] text-center pt-6 md:text-left md:pb-8.75 md:pl-7.75 lg:text-center lg:max-w-63.75 lg:pt-17.75">
+                <h3 class="text-[#333D4B] text-[24px] font-black leading-8">Planalto</h3>
+                <p class="text-[#333D4B] font-[barlow] text-[15px] font-normal leading-6.25">Brazilian dark roast with rich and velvety body, and hints of fruits and nuts</p>
+              </div>
+            </div>
+
+             <div class="flex flex-col items-center md:flex-row lg:flex-col">
+              <img src="./images/piccollo.svg" alt="">
+
+              <div class="flex flex-col gap-4 max-w-[288px] text-center pt-6 md:text-left md:pb-8.75 md:pl-7.75 lg:text-center lg:max-w-63.75 lg:pt-17.75">
+                <h3 class="text-[#333D4B] text-[24px] font-black leading-8">Piccollo</h3>
+                <p class="text-[#333D4B] font-[barlow] text-[15px] font-normal leading-6.25">Mild and smooth blend featuring notes of toasted almond and dried cherry</p>
+              </div>
+            </div>
+
+             <div class="flex flex-col items-center md:flex-row lg:flex-col">
+              <img src="./images/danche.svg" alt="">
+
+              <div class="flex flex-col gap-4 max-w-[288px] text-center pt-6 md:text-left md:pb-8.75 md:pl-7.75 lg:text-center lg:max-w-63.75 lg:pt-17.75">
+                <h3 class="text-[#333D4B] text-[24px] font-black leading-8">Danche</h3>
+                <p class="text-[#333D4B] font-[barlow] text-[15px] font-normal leading-6.25">Ethiopian hand-harvested blend densely packed with vibrant fruit notes</p>
+              </div>
+            </div>
           </div>
         </section>
       </main>
